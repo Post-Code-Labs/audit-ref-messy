@@ -1,0 +1,4 @@
+Use TypeScript for all new code. Name files kebab-case (user-profile.ts).
+Components go in components/, hooks go in hooks/.
+Always use yarn, never npm. Run `yarn checks` before every commit.
+Never commit directly to develop; open a PR against develop.
